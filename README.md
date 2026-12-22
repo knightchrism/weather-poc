@@ -2,7 +2,7 @@
 
 # 🌐 GeoKnight GIS — NOAA Weather Layers POC
 
-**GIS · Spatial Data · AI Integration Engineering**
+**GIS · Spatial Data · Geospatial QA/QC & Automation**
 
 GFS, HRRR, MRMS radar and GOES satellite layers on one map over CONUS + Florida, pulled from NOAA Open Data on AWS and animated in MapLibre GL.
 
@@ -84,4 +84,4 @@ NOAA Open Data on AWS (anonymous HTTPS)
   NOAA NSSL/NCEP Multi-Radar/Multi-Sensor System (MRMS); NOAA GOES-R Series / NESDIS (GOES-19 ABI).
 - **Libraries:** [MapLibre GL JS](https://maplibre.org/), [xarray](https://xarray.dev/), [cfgrib](https://github.com/ecmwf/cfgrib)/ecCodes, [rasterio](https://rasterio.readthedocs.io/) (GDAL/PROJ), h5netcdf/h5py, NumPy, Pillow, PyYAML, Requests; Playwright for screenshots.
 - **Basemap:** [OpenFreeMap](https://openfreemap.org/) © OpenMapTiles © OpenStreetMap contributors.
-- Built by Christopher Knight / GeoKnight GIS, with AI coding assistance.
+- Built by Christopher Knight / GeoKnight GIS.
